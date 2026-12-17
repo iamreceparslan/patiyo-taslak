@@ -124,14 +124,14 @@
         <div class="head">
           <p class="sticker sticker--butter">Irk rehberi</p>
           <h2>Hangi ırk sana uyar?</h2>
-          <p class="sub">Karakter, bakım, egzersiz ve sağlık: sahiplenmeden önce bilmen gerekenler. Bir ırka dokun, detayları gör.</p>
+          <p class="sub">Karakter, bakım, egzersiz ve sağlık: sahiplenmeden önce bilmen gerekenler. Bir ırka dokun, fotoğraf ve detayları gör.</p>
         </div>
         <div class="seg" role="tablist" aria-label="Hayvan türü">
           <button class="seg__b is-on" role="tab" aria-selected="true" data-type="kopek">🐕 Köpek ırkları <small>20</small></button>
           <button class="seg__b" role="tab" aria-selected="false" data-type="kedi">🐈 Kedi ırkları <small>10</small></button>
         </div>
         <div class="breeds" id="breedGrid" aria-live="polite"></div>
-        <p class="breeds__note">Bilgiler patiyo.app ırk rehberlerinden derlenmiştir ve genel bilgi amaçlıdır; sağlık konusunda veterinerine danış.</p>
+        <p class="breeds__note">Bilgiler patiyo.app ırk rehberlerinden derlenmiştir ve genel bilgi amaçlıdır; sağlık konusunda veterinerine danış. Fotoğraflar Wikimedia Commons'tandır; yazar ve lisans bilgisi her ırk penceresinde yazar.</p>
       </div>
     </section>
 
@@ -242,9 +242,12 @@
     </div>
   </footer>
 
+  <nav class="switcher" aria-label="Taslak seçimi"><a href="index.html" aria-current="page">Genel taslak</a><a href="kedili.html">Kedili taslak</a></nav>
+
   <dialog class="breed" id="breedDlg" aria-labelledby="bdName">
     <div class="breed__sheet">
       <button class="breed__x" type="button" aria-label="Kapat">✕</button>
+      <figure class="breed__photo" id="bdPhotoWrap" hidden><img id="bdPhoto" alt=""><figcaption id="bdCredit"></figcaption></figure>
       <div class="breed__top">
         <div class="breed__em" id="bdEm" aria-hidden="true">🐕</div>
         <div><p class="sticker sticker--mint" id="bdType">Köpek ırkı</p><h3 id="bdName"></h3></div>
@@ -262,6 +265,7 @@
   </dialog>
 
   <script src="assets/js/breeds.js" defer></script>
+  <script src="assets/js/breeds-ui.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>
