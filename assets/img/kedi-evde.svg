@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 450" fill="none">
+ <title>Pencerede uyuyan sarman kedi</title>
+ <path fill="#FFEBDA" d="M60 376V209a180 180 0 0 1 360 0v167z"/>
+ <path fill="#C3DBF9" d="M81 367V209a159 159 0 0 1 318 0v158z"/>
+ <circle cx="296" cy="132" r="42" fill="#FFF1B9"/>
+ <path fill="#91ADDA" d="M81 247l49-31 49 31v44l66-45 37 10 29-40 16-68 14 68 58 34v119H81z"/>
+ <path stroke="#FFEBDA" stroke-width="13" d="M240 45v236M80 199h320"/>
+ <rect x="26" y="356" width="428" height="31" rx="15" fill="#FFE6D2"/>
+ <ellipse cx="239" cy="394" rx="173" ry="15" fill="#8F215C" opacity=".22"/>
+ <rect x="42" y="325" width="397" height="59" rx="29" fill="#543066"/>
+ <rect x="42" y="318" width="397" height="48" rx="24" fill="#855299"/>
+ <path fill="#FFAC54" d="M172 336c-21-118 125-177 202-97 26 26 35 65 8 97z"/>
+ <path stroke="#DE6B3D" stroke-width="13" stroke-linecap="round" d="M288 211l-3 29m36-26-9 28m40-15-15 25"/>
+ <path fill="#FFBE68" d="M92 275l-7-73q-1-16 13-8l56 34q18-6 34 0l51-33q14-10 14 9l-6 70c21 91-174 92-155 1"/>
+ <path fill="#F58279" d="M103 217l31 20-29 15zm131 0-30 20 27 15z"/>
+ <path stroke="#E67F42" stroke-width="10" stroke-linecap="round" d="M169 229v22m-21-18 4 12m38-12-4 12"/>
+ <ellipse cx="170" cy="312" rx="56" ry="31" fill="#FFF2DB"/>
+ <g stroke="#4B2946" stroke-linecap="round" stroke-width="5">
+ <path d="M118 279q14 16 28 0m47 0q14 16 28 0m-51 26q-7 12-15 5m15-5q7 12 15 5M118 302l-39-6m40 17-37 6m139-17 39-6m-38 17 37 6"/>
+ </g>
+ <path fill="#774055" d="M161 296q9-4 18 0l-9 10z"/>
+ <path d="M381 285q25 57-46 57h-95" stroke="#FB914F" stroke-width="34" stroke-linecap="round"/>
+ <path d="M264 342h-26" stroke="#FFF2DB" stroke-width="34" stroke-linecap="round"/>
+ <path stroke="#D96A39" stroke-width="10" stroke-linecap="round" d="M295 331v21m25-21v21"/>
+ <path fill="#FFF6E7" d="M42 131l6 18 18 6-18 6-6 18-6-18-18-6 18-6zm390-56 5 15 15 5-15 5-5 15-5-15-15-5 15-5z"/>
+</svg>

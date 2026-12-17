@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patiyo — Kedi bakımı, sahiplenme ve patili arkadaşlar</title>
+  <meta name="description" content="Kedin için ev ziyareti, köpeğin için yürüyüş veya konaklama planla. Yakındaki bakıcıları keşfet, bir kediye veya köpeğe yuva ol ya da oyun arkadaşı bul.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#fff4ee">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+  <script type="module" src="assets/js/scene.js"></script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="header">
+    <div class="header__pill">
+      <a class="brand" href="#top"><img src="assets/img/logo.svg" width="34" height="34" alt="">Patiyo</a>
+      <nav class="nav" aria-label="Ana menü">
+        <a href="#neler-var">Neler var</a>
+        <a href="#irklar">Irk rehberi</a>
+        <a href="#nasil">Nasıl çalışır</a>
+        <a href="#guvenlik">Güvenlik</a>
+        <a href="#haber">Haber ver</a>
+        <a class="btn btn--sm" href="https://apps.apple.com/app/id6823321403">İndir</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <i class="blob blob--a" aria-hidden="true"></i><i class="blob blob--b" aria-hidden="true"></i>
+      <div class="wrap hero__in">
+        <div class="hero__text">
+          <p class="sticker">🐾 Türkiye'den başlıyoruz</p>
+          <h1>Sen yokken <span class="mark">kedine</span> kim bakacak?</h1>
+          <p class="lead">Kedin için ev ziyareti, köpeğin için yürüyüş veya konaklama planla. Yakınındaki bakıcıları keşfet ya da bir kediye veya köpeğe yuva ol.</p>
+          <div class="hero__cta">
+            <a class="store" href="https://apps.apple.com/app/id6823321403">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.34-1.8-1.42-.15-2.77.84-3.49.84-.72 0-1.83-.82-3.01-.8-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.93 1.16 9.2.77 1.1 1.68 2.35 2.88 2.3 1.16-.05 1.6-.75 2.99-.75 1.4 0 1.79.75 3.01.72 1.24-.02 2.03-1.13 2.79-2.24.88-1.28 1.24-2.53 1.26-2.59-.03-.01-2.42-.93-2.44-3.7zM14.07 5.85c.64-.77 1.07-1.84.95-2.91-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.29z"/></svg>
+              <span>İndir<strong>App Store</strong></span>
+            </a>
+            <a class="btn btn--ghost" href="#nasil">Nasıl çalışır?</a>
+          </div>
+          <ul class="hero__facts">
+            <li><strong>Ücretsiz</strong><span>Eşleşme ve mesajlaşma</span></li>
+            <li><strong>Takip yok</strong><span>Reklam takibi yapılmaz</span></li>
+            <li><strong>11 dil</strong><span>Cihaz diline göre</span></li>
+          </ul>
+        </div>
+
+        <div class="stage" aria-hidden="true">
+          <div class="stage__disc"></div>
+          <canvas data-scene="cat"></canvas>
+          <span class="chip chip--1" data-depth="18">🐱 Ev ziyareti</span>
+          <span class="chip chip--2" data-depth="-14">🐶 Yürüyüş</span>
+          <span class="chip chip--3" data-depth="22">💗 Sahiplen</span>
+          <span class="stage__hint">Kediye dokun 👆</span>
+        </div>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 60 480 60 720 20s480-40 720 10v10H0z" fill="#fff"/></svg>
+    </section>
+
+    <!-- Şerit -->
+    <section class="marquee" aria-label="Patiyo ile neler yapılır">
+      <div class="marquee__track">
+        <div class="marquee__group"><span class="c1">🐱 Kedi bakımı</span><span class="c2">🏡 Sahiplenme</span><span class="c3">🐕 Köpek yürüyüşü</span><span class="c4">🎾 Oyun buluşmaları</span><span class="c1">🛏️ Konaklama</span><span class="c2">✅ Güvenilir bakıcılar</span></div>
+        <div class="marquee__group" aria-hidden="true"><span class="c1">🐱 Kedi bakımı</span><span class="c2">🏡 Sahiplenme</span><span class="c3">🐕 Köpek yürüyüşü</span><span class="c4">🎾 Oyun buluşmaları</span><span class="c1">🛏️ Konaklama</span><span class="c2">✅ Güvenilir bakıcılar</span></div>
+      </div>
+    </section>
+
+    <!-- Neler var -->
+    <section class="section" id="neler-var">
+      <div class="wrap">
+        <div class="head">
+          <p class="sticker sticker--mint">Neler var</p>
+          <h2>Bugün neye ihtiyacın var?</h2>
+          <p class="sub">Kedi bakımından sahiplenmeye, köpek yürüyüşünden oyun buluşmalarına kadar ihtiyacına göre başla.</p>
+        </div>
+        <div class="bento">
+          <article class="tile tile--peach">
+            <div class="ico"><img src="assets/img/paw.svg" width="30" height="30" alt=""></div>
+            <h3>Kedine bakıcı bul</h3>
+            <p>Tarihleri ve kedinin rutinini paylaş. Bakıcıların profillerini ve yorumlarını incele. Ziyaret saatlerini ve ücreti birlikte kararlaştırın.</p>
+            <span class="tag">Ev ziyareti</span>
+            <span class="emoji" aria-hidden="true">🐱</span>
+          </article>
+          <article class="tile tile--mint">
+            <div class="ico"><img src="assets/img/home.svg" width="30" height="30" alt=""></div>
+            <h3>Sahiplen</h3>
+            <p>Yuva arayan kedileri ve köpekleri keşfet. Ücretsiz başvur, ilan sahibiyle tanış.</p>
+            <span class="tag">Ücretsiz başvuru</span>
+            <span class="emoji" aria-hidden="true">🏡</span>
+          </article>
+          <article class="tile tile--butter">
+            <div class="ico"><img src="assets/img/walk.svg" width="30" height="30" alt=""></div>
+            <h3>Köpek bakımı ve sosyalleşme</h3>
+            <p>Köpeğin için yürüyüş veya konaklama planla. Yakındaki hayvan sahipleriyle tanışıp oyun buluşmaları düzenle.</p>
+            <span class="tag">Oyun buluşması</span>
+            <span class="emoji" aria-hidden="true">🐕</span>
+          </article>
+          <article class="tile tile--lilac">
+            <div class="ico"><img src="assets/img/shield.svg" width="30" height="30" alt=""></div>
+            <h3>Bakıcı olarak çalış</h3>
+            <p>İş ilanlarını görmek ve başvurmak için haftalık ücretli üyelik ve aktif profil gerekir. Ücret iş almadan önce tahsil edilir. Üyelik otomatik yenilenir ve iş garantisi vermez.</p>
+            <span class="tag">Bakıcılar için</span>
+            <span class="emoji" aria-hidden="true">🧑‍🤝‍🧑</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Irk rehberi -->
+    <section class="section section--cream" id="irklar">
+      <div class="wrap">
+        <div class="head">
+          <p class="sticker sticker--butter">Irk rehberi</p>
+          <h2>Hangi ırk sana uyar?</h2>
+          <p class="sub">Karakter, bakım, egzersiz ve sağlık: sahiplenmeden önce bilmen gerekenler. Bir ırka dokun, detayları gör.</p>
+        </div>
+        <div class="seg" role="tablist" aria-label="Hayvan türü">
+          <button class="seg__b is-on" role="tab" aria-selected="true" data-type="kopek">🐕 Köpek ırkları <small>20</small></button>
+          <button class="seg__b" role="tab" aria-selected="false" data-type="kedi">🐈 Kedi ırkları <small>10</small></button>
+        </div>
+        <div class="breeds" id="breedGrid" aria-live="polite"></div>
+        <p class="breeds__note">Bilgiler patiyo.app ırk rehberlerinden derlenmiştir ve genel bilgi amaçlıdır; sağlık konusunda veterinerine danış.</p>
+      </div>
+    </section>
+
+    <!-- Nasıl çalışır -->
+    <section class="section section--pink" id="nasil">
+      <svg class="wave wave--top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 60 480 60 720 20s480-40 720 10v10H0z" fill="#fff"/></svg>
+      <div class="wrap">
+        <div class="head head--light">
+          <p class="sticker sticker--white">Nasıl çalışır</p>
+          <h2>Sosyalleşme de Patiyo'da</h2>
+          <p class="sub">Dostunun profilini birkaç adımda oluştur. Beğendiğin patiye kalp at; o da seni beğenirse sohbet başlar.</p>
+        </div>
+        <div class="phones">
+          <figure class="phones__a">
+            <div class="phone"><img src="assets/img/kesfet.jpg" alt="Ana ekran: yakındaki köpeklerin profil kartları" loading="lazy" width="600" height="1304"></div>
+            <figcaption><b>1</b><span><strong>Keşfet</strong>Yakınındaki patileri gör</span></figcaption>
+          </figure>
+          <figure class="phones__b">
+            <div class="phone"><img src="assets/img/eslesme.jpg" alt="Eşleşme ekranı ve hazır ilk mesajlar" loading="lazy" width="600" height="1304"></div>
+            <figcaption><b>2</b><span><strong>Eşleş</strong>İlk mesaj için hazır öneriler</span></figcaption>
+          </figure>
+          <figure class="phones__c">
+            <div class="phone"><img src="assets/img/sohbet.jpg" alt="Sohbet: eşleşmeden sonraki ilk mesajlar" loading="lazy" width="600" height="1304"></div>
+            <figcaption><b>3</b><span><strong>Buluş</strong>Parkta ya da sahilde tanışın</span></figcaption>
+          </figure>
+        </div>
+      </div>
+      <svg class="wave wave--bottom" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240-60 480-60 720-20s480 40 720-10v70H0z" fill="#fff"/></svg>
+    </section>
+
+    <!-- Güvenlik -->
+    <section class="section" id="guvenlik">
+      <div class="wrap safety">
+        <div class="safety__l">
+          <p class="sticker sticker--butter">Güvenlik</p>
+          <h2>Önce güven</h2>
+          <p class="sub">Profildeki doğrulama rozetini ve yorumları incele. Bakımı kararlaştırmadan önce tanış ve beklentilerini paylaş.</p>
+          <img class="cat" src="assets/img/kedi-evde.svg" width="320" height="300" alt="Pencere önünde uyuyan bir kedi" loading="lazy">
+        </div>
+        <ul class="checks">
+          <li><i>🔒</i><div><b>Verilerin senin kontrolünde</b><span>Reklam takibi yok. Hesabını ve verilerini istediğin an uygulamadan silebilirsin.</span></div></li>
+          <li><i>🚫</i><div><b>Şikâyet et ve engelle</b><span>Her profilden ve sohbetten tek dokunuşla. Şikâyetler hızla incelenir.</span></div></li>
+          <li><i>🌳</i><div><b>Buluşma ipuçları</b><span>Her sohbette kalabalık bir yerde buluşma hatırlatması.</span></div></li>
+          <li><i>📍</i><div><b>Yaklaşık konum</b><span>Tam adresin asla gösterilmez; sadece semt ve yaklaşık mesafe görünür.</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Dil / şehir -->
+    <section class="section section--cream">
+      <div class="wrap">
+        <div class="head">
+          <p class="sticker">Türkiye'den başlıyoruz</p>
+          <h2>İstanbul'dan başlayarak</h2>
+          <p class="sub">Patiyo önce Türkiye'de yayında. Diğer ülkeler sonra gelecek. Dilini seç, yakınındaki hayvanseverlerle tanış.</p>
+        </div>
+        <div class="two">
+          <article class="tile tile--white">
+            <span class="tag">Senin dilinde</span>
+            <h3>Aç, kendini evinde hisset</h3>
+            <p>Cihazının dil tercihlerine göre seçilir; dil menüsünden istediğin zaman değiştirebilirsin. Daha fazla dil yolda.</p>
+            <ul class="chips"><li>Otomatik dil</li><li>English</li><li>Türkçe</li><li>Deutsch</li><li>Español</li><li>Français</li><li>Italiano</li><li>Português</li><li>Nederlands</li><li>Русский</li><li>简体中文</li><li>日本語</li></ul>
+          </article>
+          <article class="tile tile--white">
+            <span class="tag">Senin şehrinde</span>
+            <h3>Yakındaki patilerle tanış</h3>
+            <p>Şehrini ve semtini seç. İstanbul'da bölgendeki bakıcıları ve sahiplenme ilanlarını keşfet. Sonuçlar bölgeye göre değişebilir.</p>
+            <a class="more" href="https://patiyo.app/gizlilik">Gizlilik ve bölgesel bilgiler →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Haber listesi -->
+    <section class="section" id="haber">
+      <div class="wrap">
+        <div class="news">
+          <div class="news__3d" aria-hidden="true"><canvas data-scene="paw"></canvas></div>
+          <div class="news__txt">
+            <p class="sticker sticker--white">Haber listesi</p>
+            <h2>Yenilikleri ilk sen öğren</h2>
+            <p class="sub">Yeni özellikler ve yeni ülkeler için haber listesine katıl.</p>
+            <!-- Taslak: form şimdilik çalışmıyor; yayında patiyo.app/js/waitlist.js (Supabase) ile bağlanacak -->
+            <form class="form" id="waitlist" novalidate>
+              <div class="form__row">
+                <input type="email" name="email" required autocomplete="email" placeholder="E-posta adresin" aria-label="E-posta">
+                <button class="btn btn--dark" type="submit">Haber ver</button>
+              </div>
+              <label class="check"><input type="checkbox" required> <span>Haberler için e-postamın saklanmasına onay veriyorum. <a href="https://patiyo.app/gizlilik">Aydınlatma metni</a></span></label>
+              <p class="msg" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <a class="brand" href="#top"><img src="assets/img/logo.svg" width="30" height="30" alt="">Patiyo</a>
+      <nav aria-label="Alt menü">
+        <a href="https://patiyo.app/gizlilik">Gizlilik ve KVKK</a>
+        <a href="https://patiyo.app/kullanim-kosullari">Kullanım Koşulları</a>
+        <a href="https://patiyo.app/destek">Destek</a>
+        <a href="https://patiyo.app/hesap-silme">Hesap silme</a>
+      </nav>
+      <p>© 2026 E-Zone Shop LLC</p>
+    </div>
+  </footer>
+
+  <dialog class="breed" id="breedDlg" aria-labelledby="bdName">
+    <div class="breed__sheet">
+      <button class="breed__x" type="button" aria-label="Kapat">✕</button>
+      <div class="breed__top">
+        <div class="breed__em" id="bdEm" aria-hidden="true">🐕</div>
+        <div><p class="sticker sticker--mint" id="bdType">Köpek ırkı</p><h3 id="bdName"></h3></div>
+      </div>
+      <p class="breed__short" id="bdShort"></p>
+      <dl class="breed__facts" id="bdFacts"></dl>
+      <div class="breed__scales" id="bdScales"></div>
+      <div class="breed__acc" id="bdAcc"></div>
+      <div class="breed__faq" id="bdFaq"></div>
+      <div class="breed__cta">
+        <a class="btn" id="bdApp" href="https://apps.apple.com/app/id6823321403">Patiyo'da sahiplerle tanış</a>
+        <a class="btn btn--ghost" id="bdFull" href="https://patiyo.app/irk/" target="_blank" rel="noopener">Tam rehber ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/breeds.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
